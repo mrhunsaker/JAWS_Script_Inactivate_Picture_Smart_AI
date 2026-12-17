@@ -1,0 +1,6 @@
+site_name: JAWS_Script_Inactivate_Picture_Smart_AI
+site_description: Initial project documentation.
+repo_url: https://github.com/mrhunsaker/JAWS_Script_Inactivate_Picture_Smart_AI
+
+theme:
+  name: catppuccin
