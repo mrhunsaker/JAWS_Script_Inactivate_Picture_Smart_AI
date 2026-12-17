@@ -1,6 +1,6 @@
 # JAWS Script: Inactivate Picture Smart AI on a Given URL
 
-This repository contains a JAWS script intended to inactivate Picture Smart AI on a specified URL. It is a narrowly scoped assistive-technology customization rather than a standalone desktop application.
+This repository describes an intended JAWS script to inactivate Picture Smart AI on a specified URL. The current repository does not yet contain the script source or an installable artifact.
 
 [Browse the source repository](https://github.com/mrhunsaker/JAWS_Script_Inactivate_Picture_Smart_AI)
 
@@ -21,3 +21,7 @@ The script is intended for users who want JAWS to avoid invoking Picture Smart A
 If the script does not take effect, confirm that JAWS is loading the customized script set, that the URL condition matches the browser's actual address, and that no other script or configuration overrides the behavior. Include the JAWS version, browser, example URL (remove private query parameters), and relevant script excerpt when reporting a problem.
 
 The [GitHub repository](https://github.com/mrhunsaker/JAWS_Script_Inactivate_Picture_Smart_AI) is the authoritative location for source and future installation guidance.
+
+## Current source status
+
+- [Source and implementation status](source-status.md) — the intended behavior is described, but the current repository does not yet contain an installable JAWS script.
